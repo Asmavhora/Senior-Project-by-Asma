@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f7fb;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  
+}
+
+.left-panel 
+{
+    width: 450px;
+    padding: 50%;
+
+}
+.map-section{
+      width: 60%;
+
+}
+
+
+
+.controls {
+  width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.destinations {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.destinations li {
+  padding: 8px;
+  margin-bottom: 5px;
+  background: #e9eef6;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.destinations li:hover {
+  background: #d6e4ff;
+}
+
+.destinations li.active {
+  background: #4a90e2;
+  color: white;
+}
+
+.speed-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.speed-options button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  background: #e9eef6;
+  cursor: pointer;
+}
+
+.speed-options button.active {
+  background: #4a90e2;
+  color: white;
+}
+
+#navigateBtn {
+  width: 100%;
+  padding: 40px;
+  border: none;
+  border-radius: 5px;
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.map {
+  position: absolute;
+  flex: 1;
+  height: 700px;
+  width: 900px;
+  background: url("images/a-1.jpg");
+  background-size:cover;
+  border-radius: 70px;
+  overflow: hidden;
+  
+}
+
+#car {
+  position: absolute;
+  left: 20px;
+  top: 400px;
+  font-size: 30px;
+  transition-property: left 1s linear, top 1s linear;
+  transition-timing-function: linear;
+}
+
+.location {
+  position: absolute;
+  padding: 5px 10px;
+  background: white;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Destination Positions */
+.airport { left: 500px; top: 50px; }
+.hospital { left: 100px; top: 80px; }
+.mall { left: 600px; top: 250px; }
+.restaurant { left: 200px; top: 300px; }
+.EWU { left: 450px; top: 420px; }
+.AMC{ left: 700px; top: 150px; }
+
+.status {
+  margin-bottom: 10px;
+  font-weight: bold;
+}

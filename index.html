@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Asma's Car Nevigation System</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>🗺 Asma-GPS Route Planner</h1>
+    <p>Select your destination and begin your journey</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Control Section -->
+    <section class="controls">
+      <h2>Select Destination</h2>
+
+      <ul class="destinations">
+        <li class="active" data-dest="Airport">Airport</li>
+        <li data-dest="Hospital">Hospital</li>
+        <li data-dest="Shopping Mall">Shopping Center</li>
+        <li data-dest="Restaurant">Restaurant</li>
+        <li data-dest="EWU">EWU University</li>
+        <li data-dest="AMC">AMC Theaters</li>
+      </ul>
+
+      <h2>Choose Speed</h2>
+      <div class="speed-options">
+        <button class="speed active" data-speed="40">Low</button>
+        <button class="speed" data-speed="60">Medium</button>
+        <button class="speed" data-speed="100">High</button>
+      </div>
+
+      <button id="navigateBtn">▶ Start Navigation</button>
+
+      <div class="info">
+        <p><strong>Total Distance:</strong> <span id="distance">0</span> km</p>
+        <p><strong>Current Speed:</strong> <span id="speed">60</span> km/h</p>
+        <p><strong>Travel Duration:</strong> <span id="time">0</span> min</p>
+      </div>
+    </section>
+
+    <!-- Map Display Section -->
+    <section class="map-panel">
+      <div class="status" id="status">🟢 System Ready</div>
+
+      <div class="map">
+                <div class="car" id="car">🚗</div>
+
+
+              <img src="images/C-3.jpg" width="35">
+
+
+        </div>
+
+        <div class="location airport">Airport</div>
+        <div class="location hospital">Hospital</div>
+        <div class="location mall">Shopping Center</div>
+        <div class="location restaurant">Restaurant</div>
+        <div class="location EWU">EWU</div>
+        <div class="location AMC">AMC</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
